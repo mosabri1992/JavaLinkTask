@@ -1,4 +1,18 @@
 package chapter9;
 
-public class WeddingCake {
+public class WeddingCake extends Cake{
+    public int getTiers() {
+        return tiers;
+    }
+
+    public void setTiers(int tiers) {
+        this.tiers = tiers;
+    }
+
+    private int tiers;
+
+
+    public WeddingCake(String flavor) {
+        super(flavor);
+    }
 }
