@@ -38,5 +38,6 @@ public class TestResults {
         grades.put("Nikolay", 79);
 
         return grades;
+
     }
 }
