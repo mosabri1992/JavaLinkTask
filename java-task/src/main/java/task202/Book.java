@@ -14,7 +14,9 @@ public class Book {
         this.category = category;
     }
 
+    // prints the book details
     void print() {
-        System.out.println(bookId + " " + title + " " + author + " " + category);
+        System.out.println("ID: " + bookId + ", Title: " + title
+                + ", Author: " + author + ", Category: " + category);
     }
 }

@@ -1,5 +1,7 @@
 package task204;
 
+import java.util.Scanner;
+
 public class License {
 
     String number;
@@ -16,14 +18,28 @@ public class License {
         this.address = address;
     }
 
+    // prints the license details
     void print() {
-        System.out.println(number + " " + name + " " + address);
+        System.out.println("Number: " + number + ", Name: " + name + ", Address: " + address);
     }
 
     public static void main(String[] args) {
-        License l1 = new License("DL-1001");
-        License l2 = new License("DL-2002", "Omar", "Jeddah");
+        Scanner input = new Scanner(System.in);
 
+        System.out.println("First license (number only)");
+        System.out.print("Number: ");
+        License l1 = new License(input.nextLine());
+
+        System.out.println("Second license (all details)");
+        System.out.print("Number: ");
+        String number = input.nextLine();
+        System.out.print("Name: ");
+        String name = input.nextLine();
+        System.out.print("Address: ");
+        String address = input.nextLine();
+        License l2 = new License(number, name, address);
+
+        System.out.println("Licenses:");
         l1.print();
         l2.print();
     }

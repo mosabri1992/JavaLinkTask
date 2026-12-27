@@ -1,7 +1,10 @@
 package task206;
 
+import java.util.Scanner;
+
 public class GradeCalculator {
 
+    // prints the average grade for each student
     static void printAverages(int[][] grades) {
         for (int i = 0; i < grades.length; i++) {
             int sum = 0;
@@ -14,11 +17,19 @@ public class GradeCalculator {
     }
 
     public static void main(String[] args) {
-        int[][] grades = {
-                {80, 90, 70, 85, 95},
-                {60, 75, 80, 70, 65},
-                {100, 95, 98, 92, 90}
-        };
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("How many students? ");
+        int students = Integer.parseInt(input.nextLine());
+        int[][] grades = new int[students][5];
+
+        for (int i = 0; i < students; i++) {
+            System.out.println("Student " + (i + 1));
+            for (int j = 0; j < 5; j++) {
+                System.out.print("Exam " + (j + 1) + " grade: ");
+                grades[i][j] = Integer.parseInt(input.nextLine());
+            }
+        }
 
         printAverages(grades);
     }

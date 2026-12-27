@@ -14,7 +14,9 @@ public class PhoneRecord {
         this.group = group;
     }
 
+    // prints the record details
     void print() {
-        System.out.println(id + " " + name + " " + telephone + " " + group);
+        System.out.println("ID: " + id + ", Name: " + name
+                + ", Telephone: " + telephone + ", Group: " + group);
     }
 }
